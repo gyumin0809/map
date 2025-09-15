@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/erp42_navigation/erp42_navigation.egg-info/PKG-INFO
+writing dependency_links to ../../build/erp42_navigation/erp42_navigation.egg-info/dependency_links.txt
+writing entry points to ../../build/erp42_navigation/erp42_navigation.egg-info/entry_points.txt
+writing requirements to ../../build/erp42_navigation/erp42_navigation.egg-info/requires.txt
+writing top-level names to ../../build/erp42_navigation/erp42_navigation.egg-info/top_level.txt
+reading manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+writing manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+copying launch/erp42_stack.launch.py -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/launch
+running install_egg_info
+removing '/home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info' (and everything under it)
+Copying ../../build/erp42_navigation/erp42_navigation.egg-info to /home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info
+running install_scripts
+Installing csv_any_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+Installing csv_map_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+Installing osm_map_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+Installing path_from_osm script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+writing list of installed files to '/home/sds/map_ws/build/erp42_navigation/install.log'

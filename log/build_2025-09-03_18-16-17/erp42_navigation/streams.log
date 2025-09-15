@@ -1,0 +1,29 @@
+[0.485s] Invoking command in '/home/sds/map_ws/src/erp42_navigation': PYTHONPATH=/home/sds/map_ws/build/erp42_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/erp42_navigation build --build-base /home/sds/map_ws/build/erp42_navigation/build install --record /home/sds/map_ws/build/erp42_navigation/install.log --single-version-externally-managed install_data
+[0.636s] running egg_info
+[0.645s] writing ../../build/erp42_navigation/erp42_navigation.egg-info/PKG-INFO
+[0.645s] writing dependency_links to ../../build/erp42_navigation/erp42_navigation.egg-info/dependency_links.txt
+[0.645s] writing entry points to ../../build/erp42_navigation/erp42_navigation.egg-info/entry_points.txt
+[0.645s] writing requirements to ../../build/erp42_navigation/erp42_navigation.egg-info/requires.txt
+[0.645s] writing top-level names to ../../build/erp42_navigation/erp42_navigation.egg-info/top_level.txt
+[0.666s] reading manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+[0.667s] writing manifest file '../../build/erp42_navigation/erp42_navigation.egg-info/SOURCES.txt'
+[0.667s] running build
+[0.667s] running build_py
+[0.667s] running install
+[0.670s] running install_lib
+[0.680s] running install_data
+[0.680s] copying launch/erp42_stack.launch.py -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/launch
+[0.681s] copying maps/osm_nav2_map.pgm -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/maps
+[0.682s] copying maps/osm_nav2_map.yaml -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/maps
+[0.682s] copying config/nav2.yaml -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/config
+[0.682s] copying config/ekf.yaml -> /home/sds/map_ws/install/erp42_navigation/share/erp42_navigation/config
+[0.682s] running install_egg_info
+[0.693s] removing '/home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info' (and everything under it)
+[0.693s] Copying ../../build/erp42_navigation/erp42_navigation.egg-info to /home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages/erp42_navigation-0.0.1-py3.10.egg-info
+[0.693s] running install_scripts
+[0.714s] Installing csv_any_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.714s] Installing csv_map_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.714s] Installing osm_map_marker script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.714s] Installing path_from_osm script to /home/sds/map_ws/install/erp42_navigation/lib/erp42_navigation
+[0.715s] writing list of installed files to '/home/sds/map_ws/build/erp42_navigation/install.log'
+[0.728s] Invoked command in '/home/sds/map_ws/src/erp42_navigation' returned '0': PYTHONPATH=/home/sds/map_ws/build/erp42_navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/sds/map_ws/install/erp42_navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/erp42_navigation build --build-base /home/sds/map_ws/build/erp42_navigation/build install --record /home/sds/map_ws/build/erp42_navigation/install.log --single-version-externally-managed install_data
